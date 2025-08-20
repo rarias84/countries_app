@@ -1,10 +1,3 @@
-//
-//  CountriesAppUITests.swift
-//  CountriesAppUITests
-//
-//  Created by Reinaldo Arias on 19/8/25.
-//
-
 import XCTest
 
 final class CountriesAppUITests: XCTestCase {
